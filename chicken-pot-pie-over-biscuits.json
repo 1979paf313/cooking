@@ -1,0 +1,371 @@
+{
+  "schema_version": 1,
+  "id": "chicken-pot-pie-over-biscuits",
+  "title": "Chicken Pot Pie Filling Over Grands Biscuits",
+  "recipe_type": "main",
+  "standardization": {
+    "status": "standardized"
+  },
+  "time": {
+    "prep_minutes": 20,
+    "cook_minutes": 30,
+    "total_minutes": 50
+  },
+  "nutrition": null,
+  "elements": [
+    {
+      "id": "filling",
+      "name": "Chicken pot pie filling",
+      "ingredients": [
+        {
+          "id": "butter",
+          "name": "Butter",
+          "quantity": 8,
+          "unit": "tbsp",
+          "prep": "",
+          "optional": false,
+          "scale_mode": "linear"
+        },
+        {
+          "id": "onion",
+          "name": "Yellow onion",
+          "quantity": 1,
+          "unit": "cup",
+          "prep": "finely diced",
+          "optional": false,
+          "scale_mode": "linear"
+        },
+        {
+          "id": "carrots",
+          "name": "Carrots",
+          "quantity": 1,
+          "unit": "cup",
+          "prep": "small dice",
+          "optional": false,
+          "scale_mode": "linear"
+        },
+        {
+          "id": "celery",
+          "name": "Celery",
+          "quantity": 0.75,
+          "unit": "cup",
+          "prep": "diced",
+          "optional": false,
+          "scale_mode": "linear"
+        },
+        {
+          "id": "garlic",
+          "name": "Garlic",
+          "quantity": 3,
+          "unit": "cloves",
+          "prep": "minced",
+          "optional": false,
+          "scale_mode": "linear"
+        },
+        {
+          "id": "flour",
+          "name": "All-purpose flour",
+          "quantity": 0.6666666666666666,
+          "unit": "cup",
+          "prep": "about 80 g",
+          "optional": false,
+          "scale_mode": "linear"
+        },
+        {
+          "id": "broth",
+          "name": "Chicken broth",
+          "quantity": 4,
+          "unit": "cup",
+          "prep": "",
+          "optional": false,
+          "scale_mode": "linear"
+        },
+        {
+          "id": "milk",
+          "name": "Whole milk",
+          "quantity": 1,
+          "unit": "cup",
+          "prep": "",
+          "optional": false,
+          "scale_mode": "linear"
+        },
+        {
+          "id": "cream",
+          "name": "Heavy cream",
+          "quantity": 0.5,
+          "unit": "cup",
+          "prep": "",
+          "optional": false,
+          "scale_mode": "linear"
+        },
+        {
+          "id": "thyme",
+          "name": "Dried thyme",
+          "quantity": 1,
+          "unit": "tsp",
+          "prep": "",
+          "optional": false,
+          "scale_mode": "linear"
+        },
+        {
+          "id": "rosemary",
+          "name": "Dried rosemary",
+          "quantity": 0.25,
+          "unit": "tsp",
+          "prep": "crushed",
+          "optional": true,
+          "scale_mode": "linear"
+        },
+        {
+          "id": "sage",
+          "name": "Dried sage",
+          "quantity": 0.5,
+          "unit": "tsp",
+          "prep": "",
+          "optional": false,
+          "scale_mode": "linear"
+        },
+        {
+          "id": "pepper",
+          "name": "Black pepper",
+          "quantity": 0.75,
+          "unit": "tsp",
+          "prep": "",
+          "optional": false,
+          "scale_mode": "linear"
+        },
+        {
+          "id": "worcestershire",
+          "name": "Worcestershire sauce",
+          "quantity": 1,
+          "unit": "tsp",
+          "prep": "",
+          "optional": true,
+          "scale_mode": "linear"
+        },
+        {
+          "id": "chicken",
+          "name": "Cooked seasoned shredded chicken",
+          "quantity": 2,
+          "unit": "lb",
+          "prep": "",
+          "optional": false,
+          "scale_mode": "linear"
+        },
+        {
+          "id": "peas",
+          "name": "Frozen peas",
+          "quantity": 1.5,
+          "unit": "cup",
+          "prep": "",
+          "optional": false,
+          "scale_mode": "linear"
+        },
+        {
+          "id": "corn",
+          "name": "Frozen corn",
+          "quantity": 1,
+          "unit": "cup",
+          "prep": "",
+          "optional": true,
+          "scale_mode": "linear"
+        },
+        {
+          "id": "salt",
+          "name": "Salt",
+          "quantity": null,
+          "unit": null,
+          "prep": "to taste after adding chicken",
+          "optional": false,
+          "scale_mode": "to_taste"
+        }
+      ],
+      "steps": [
+        {
+          "id": "f1",
+          "instruction": "Melt butter over medium heat in a large Dutch oven. Add onion, carrots and celery; cook 7–9 minutes until mostly tender.",
+          "ingredient_uses": [
+            {
+              "ingredient_id": "butter",
+              "quantity": 8,
+              "unit": "tbsp"
+            },
+            {
+              "ingredient_id": "onion",
+              "quantity": 1,
+              "unit": "cup"
+            },
+            {
+              "ingredient_id": "carrots",
+              "quantity": 1,
+              "unit": "cup"
+            },
+            {
+              "ingredient_id": "celery",
+              "quantity": 0.75,
+              "unit": "cup"
+            }
+          ]
+        },
+        {
+          "id": "f2",
+          "instruction": "Add garlic and cook 30–60 seconds.",
+          "ingredient_uses": [
+            {
+              "ingredient_id": "garlic",
+              "quantity": 3,
+              "unit": "cloves"
+            }
+          ]
+        },
+        {
+          "id": "f3",
+          "instruction": "Sprinkle flour over vegetables and stir continuously for 1–2 minutes.",
+          "ingredient_uses": [
+            {
+              "ingredient_id": "flour",
+              "quantity": 0.6666666666666666,
+              "unit": "cup"
+            }
+          ]
+        },
+        {
+          "id": "f4",
+          "instruction": "Gradually stir in chicken broth, starting with about ½ cup at a time. Stir in milk and cream.",
+          "ingredient_uses": [
+            {
+              "ingredient_id": "broth",
+              "quantity": 4,
+              "unit": "cup"
+            },
+            {
+              "ingredient_id": "milk",
+              "quantity": 1,
+              "unit": "cup"
+            },
+            {
+              "ingredient_id": "cream",
+              "quantity": 0.5,
+              "unit": "cup"
+            }
+          ]
+        },
+        {
+          "id": "f5",
+          "instruction": "Add thyme, crushed rosemary, sage, pepper and optional Worcestershire. Bring to a gentle simmer and cook 5–7 minutes, stirring frequently.",
+          "ingredient_uses": [
+            {
+              "ingredient_id": "thyme",
+              "quantity": 1,
+              "unit": "tsp"
+            },
+            {
+              "ingredient_id": "rosemary",
+              "quantity": 0.25,
+              "unit": "tsp"
+            },
+            {
+              "ingredient_id": "sage",
+              "quantity": 0.5,
+              "unit": "tsp"
+            },
+            {
+              "ingredient_id": "pepper",
+              "quantity": 0.75,
+              "unit": "tsp"
+            },
+            {
+              "ingredient_id": "worcestershire",
+              "quantity": 1,
+              "unit": "tsp"
+            }
+          ]
+        },
+        {
+          "id": "f6",
+          "instruction": "Stir in cooked shredded chicken, frozen peas and optional frozen corn. Simmer gently 5–8 minutes until heated through (165°F for reheated chicken).",
+          "ingredient_uses": [
+            {
+              "ingredient_id": "chicken",
+              "quantity": 2,
+              "unit": "lb"
+            },
+            {
+              "ingredient_id": "peas",
+              "quantity": 1.5,
+              "unit": "cup"
+            },
+            {
+              "ingredient_id": "corn",
+              "quantity": 1,
+              "unit": "cup"
+            }
+          ]
+        },
+        {
+          "id": "f7",
+          "instruction": "Taste and adjust salt. If too thick, add broth ¼ cup at a time; if too thin, simmer uncovered.",
+          "ingredient_uses": [
+            {
+              "ingredient_id": "salt",
+              "quantity": null,
+              "unit": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biscuits",
+      "name": "Grands biscuits",
+      "ingredients": [
+        {
+          "id": "biscuits",
+          "name": "Pillsbury Grands biscuits",
+          "quantity": 16,
+          "unit": "each",
+          "prep": "2 tubes",
+          "optional": false,
+          "scale_mode": "linear"
+        }
+      ],
+      "steps": [
+        {
+          "id": "b1",
+          "instruction": "Bake biscuits according to package directions until golden, timing them to finish with the filling.",
+          "ingredient_uses": [
+            {
+              "ingredient_id": "biscuits",
+              "quantity": 16,
+              "unit": "each"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pre_steps": [
+    {
+      "id": "p1",
+      "instruction": "Dice the vegetables, mince garlic and preheat oven according to biscuit package directions.",
+      "ingredient_uses": []
+    }
+  ],
+  "final_steps": [
+    {
+      "id": "s1",
+      "instruction": "Split hot biscuits horizontally, arrange cut-side up and spoon the hot filling over them immediately before serving.",
+      "ingredient_uses": []
+    }
+  ],
+  "notes": [
+    "Serves 7–8; two 8-count tubes provide 16 biscuits.",
+    "Use 1½ cups whole milk instead of milk and cream if needed.",
+    "Chicken is already seasoned; do not salt the gravy until the chicken has been added.",
+    "Keep biscuits and filling separate until serving."
+  ],
+  "yield": {
+    "quantity": 8,
+    "unit": "servings"
+  }
+}
